@@ -1,16 +1,40 @@
-## Hi there 👋
+# Olá, eu sou o Jean Lucas
 
-<!--
-**jeanlclucas/jeanlclucas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho como assistente de TI em Curitiba e desenvolvo sistemas web e automações.
 
-Here are some ideas to get you started:
+Sou formado em Ciência da Computação, com colação de grau em janeiro de 2027. Estou em processo de matrícula na pós em segurança cibernética, com início previsto para maio, e quero me aprofundar nessa área junto com o desenvolvimento.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+
+### [AgroSafe](https://github.com/jeanlclucas/agrosafe)
+
+[![Portaria do AgroSafe bloqueando uma entrada e depois liberando com a justificativa do gestor](https://raw.githubusercontent.com/jeanlclucas/agrosafe/main/docs/images/portaria.gif)](https://agrosafe-demo.vercel.app)
+
+Controle de entrada em granjas. Quem esteve em uma granja precisa esperar um prazo antes de entrar em outra, para não levar doenças. O sistema identifica a pessoa pelo rosto ou CPF, calcula o prazo e libera ou bloqueia a entrada.
+
+- **Segurança:** senhas com Argon2, dados do rosto criptografados, três perfis de acesso e registro de quem fez o quê.
+- **Qualidade:** testes automáticos das regras, da API e das telas, que rodam a cada envio no GitHub.
+- **Tecnologias:** React, TypeScript, Node.js, Fastify, PostgreSQL e Prisma.
+
+**[Testar a demonstração](https://agrosafe-demo.vercel.app)**, com pessoas e granjas fictícias. O servidor é gratuito e pode levar cerca de um minuto para abrir na primeira vez.
+
+### [Assistente de TI para Google Chat](https://github.com/jeanlclucas/assistente-ti-google-chat)
+
+Assistente com IA que criei no meu trabalho, em uma instituição de ensino superior. Ele conversa com o usuário, orienta nos problemas mais simples e, quando precisa de um técnico, abre o chamado no GLPI depois da confirmação da pessoa.
+
+- **Desafio:** quando o GLPI falhava, a conversa se perdia. Encontrei a causa pelos logs, corrigi e criei um teste para o erro não voltar.
+- **Tecnologias:** Google Apps Script, JavaScript, Gemini e API do GLPI.
+
+## Tecnologias dos meus projetos
+
+| Área | Tecnologias |
+| --- | --- |
+| Desenvolvimento | JavaScript, TypeScript, React, Node.js, SQL |
+| Automação | Google Apps Script, integração entre APIs, Gemini |
+| Suporte de TI | GLPI, Google Workspace |
+
+Também sou fundador da Well's, uma empresa de tecnologia em fase inicial.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/jean-lucas-carvalho/) · [carvalho.jeanlucas@gmail.com](mailto:carvalho.jeanlucas@gmail.com)
