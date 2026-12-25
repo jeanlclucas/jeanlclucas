@@ -1,8 +1,10 @@
 # Olá, eu sou o Jean Lucas
 
-Trabalho como assistente de TI em Curitiba e desenvolvo sistemas web e automações.
+Sou formado em Ciência da Computação e inicio a pós-graduação em cibersegurança em 2027.
 
-Sou formado em Ciência da Computação, com colação de grau em janeiro de 2027. Estou em processo de matrícula na pós em segurança cibernética, com início previsto para maio, e quero me aprofundar nessa área junto com o desenvolvimento.
+Trabalho como técnico de TI em Curitiba, atendendo chamados N1 e N2. Também desenvolvo sistemas web, APIs, automações e chatbots.
+
+No trabalho, também faço varreduras de segurança na rede, com autorização do meu gestor, e entrego um relatório com o que encontrei. Uso o Wireshark para analisar o tráfego e o Nmap para mapear portas e serviços.
 
 ## Projetos
 
@@ -23,6 +25,7 @@ Controle de entrada em granjas. Quem esteve em uma granja precisa esperar um pra
 Assistente com IA que criei no meu trabalho, em uma instituição de ensino superior. Ele conversa com o usuário, orienta nos problemas mais simples e, quando precisa de um técnico, abre o chamado no GLPI depois da confirmação da pessoa.
 
 - **Desafio:** quando o GLPI falhava, a conversa se perdia. Encontrei a causa pelos logs, corrigi e criei um teste para o erro não voltar.
+- **Segurança e qualidade:** esconde senhas com número ou símbolo, separa conversas privadas de grupos e tem 47 testes automáticos.
 - **Tecnologias:** Google Apps Script, JavaScript, Gemini e API do GLPI.
 
 ## Tecnologias dos meus projetos
@@ -32,6 +35,7 @@ Assistente com IA que criei no meu trabalho, em uma instituição de ensino supe
 | Desenvolvimento | JavaScript, TypeScript, React, Node.js, SQL |
 | Automação | Google Apps Script, integração entre APIs, Gemini |
 | Suporte de TI | GLPI, Google Workspace |
+| Redes e segurança | Wireshark, Nmap |
 
 Também sou fundador da Well's, uma empresa de tecnologia em fase inicial.
 
