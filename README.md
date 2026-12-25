@@ -28,14 +28,14 @@ Assistente com IA que criei no meu trabalho, em uma instituição de ensino supe
 - **Segurança e qualidade:** esconde senhas com número ou símbolo, separa conversas privadas de grupos e tem 47 testes automáticos.
 - **Tecnologias:** Google Apps Script, JavaScript, Gemini e API do GLPI.
 
-## Tecnologias dos meus projetos
+## Tecnologias
 
 | Área | Tecnologias |
 | --- | --- |
 | Desenvolvimento | JavaScript, TypeScript, React, Node.js, SQL |
 | Automação | Google Apps Script, integração entre APIs, Gemini |
-| Suporte de TI | GLPI, Google Workspace |
-| Redes e segurança | Wireshark, Nmap |
+| Suporte de TI | GLPI, Google Workspace, Active Directory, Windows Server, Linux |
+| Redes e segurança | Wireshark, Nmap, DHCP, VPN, SSH, MikroTik (laboratório) |
 
 Também sou fundador da Well's, uma empresa de tecnologia em fase inicial.
 
