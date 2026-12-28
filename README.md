@@ -22,7 +22,7 @@ Controle de entrada em granjas. Quem esteve em uma granja precisa esperar um pra
 
 ### [Assistente de TI para Google Chat](https://github.com/jeanlclucas/assistente-ti-google-chat)
 
-Versão genérica, feita para portfólio, de um assistente de suporte com IA. A ideia veio do chatbot que desenvolvi com um colega no meu trabalho, que é um sistema separado.
+Versão genérica, feita para portfólio, de um chatbot de suporte que desenvolvi no meu trabalho. A versão original está em uso lá.
 
 O assistente conversa com o usuário, orienta nos problemas mais simples e, quando precisa de um técnico, abre o chamado no GLPI depois da confirmação da pessoa.
 
