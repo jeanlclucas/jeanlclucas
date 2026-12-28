@@ -6,6 +6,8 @@ Trabalho como técnico de TI em Curitiba, atendendo chamados N1 e N2. Também de
 
 No trabalho, também faço varreduras de segurança na rede, com autorização do meu gestor, e entrego um relatório com o que encontrei. Uso o Wireshark para analisar o tráfego e o Nmap para mapear portas e serviços.
 
+> **English:** I have a degree in Computer Science and work as an IT support technician in Curitiba, Brazil. I also build web systems, APIs and chatbots. At work, I run authorized network scans with Nmap, analyze traffic with Wireshark and report what I find. In 2027, I will start a postgraduate program in cybersecurity.
+
 ## Projetos
 
 ### [AgroSafe](https://github.com/jeanlclucas/agrosafe)
@@ -40,7 +42,7 @@ Versão genérica, feita para portfólio, de um chatbot de suporte que desenvolv
 O assistente conversa com o usuário, orienta nos problemas mais simples e, quando precisa de um técnico, abre o chamado no GLPI depois da confirmação da pessoa.
 
 - **Desafio:** quando o GLPI falhava, a conversa se perdia. Encontrei a causa pelos logs, corrigi e criei um teste para o erro não voltar.
-- **Segurança e qualidade:** esconde senhas que reconhece na conversa, separa conversas privadas de grupos e tem 52 testes automáticos.
+- **Segurança e qualidade:** esconde senhas que reconhece na conversa, separa conversas privadas de grupos e tem mais de 50 testes automáticos.
 - **Tecnologias:** Google Apps Script, JavaScript, Gemini e API do GLPI.
 
 ## Tecnologias
